@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIOS y UEFI</title>
+  <link rel="stylesheet" href="./styles/css.css" />
+</head>
+<body>
+  <!-- 🔹 NAV -->
+  <nav>
+    <h1>Sistemas Operativos</h1>
+    <ul>
+      
+      <li><a href="./index.html">Volver al inicio</a></li>
+    </ul>
+  </nav>
+
+  <!-- 🔹 CONTENIDO PRINCIPAL -->
+  <main class="main-content container" id="bios-uefi">
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">💡</div>
+        <h2 class="section-title">BIOS (Basic Input/Output System)</h2>
+      </div>
+
+      <div class="card card-large">
+        <h3 class="card-title-large">¿Qué es la BIOS?</h3>
+        <p>
+          El <strong>BIOS</strong> (Sistema Básico de Entrada/Salida) es el primer software que se ejecuta al encender una computadora.  
+          Inicializa y prueba los componentes de hardware mediante el proceso <strong>POST (Power-On Self Test)</strong>, asegurando que todo funcione correctamente antes de cargar el sistema operativo.
+        </p>
+        <div class="grid grid-2">
+          <div>
+            <h4>Funciones principales:</h4>
+            <ul class="concept-list">
+              <li><strong>Inicialización:</strong> Prepara los dispositivos y verifica su correcto funcionamiento.</li>
+              <li><strong>Configuración:</strong> Permite ajustar opciones como la secuencia de arranque, fecha y hora.</li>
+              <li><strong>Comunicación:</strong> Actúa como puente entre el hardware y el sistema operativo.</li>
+              <li><strong>Diagnóstico:</strong> Informa de fallos mediante señales acústicas o códigos.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Características:</h4>
+            <ul class="detail-list">
+              <li>Está almacenado en un chip ROM de la placa base.</li>
+              <li>Funciona incluso sin sistema operativo.</li>
+              <li>Su interfaz es de texto, aunque versiones modernas ofrecen GUI.</li>
+              <li>Permite configurar el orden de arranque del sistema.</li>
+            </ul>
+          </div>
+        </div>
+        <p>
+          En resumen, la BIOS garantiza que los componentes esenciales del sistema estén listos para funcionar y 
+          que el sistema operativo pueda comunicarse con el hardware correctamente.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon section-icon-accent">🚀</div>
+        <h2 class="section-title">UEFI (Unified Extensible Firmware Interface)</h2>
+      </div>
+
+      <div class="card card-large">
+        <h3 class="card-title-large">Evolución moderna del BIOS</h3>
+        <p>
+          El <strong>UEFI</strong> es la interfaz de firmware moderna que reemplaza al BIOS tradicional.  
+          Diseñada para ofrecer mayor flexibilidad, seguridad y compatibilidad con hardware y software actuales, 
+          UEFI redefine la forma en que el sistema operativo interactúa con los componentes internos.
+        </p>
+
+        <div class="grid grid-2">
+          <div>
+            <h4>Ventajas principales:</h4>
+            <ul class="concept-list">
+              <li><strong>Arranque seguro (Secure Boot):</strong> Protege el sistema contra malware verificando el firmware antes de ejecutarlo.</li>
+              <li><strong>Soporte para discos GPT:</strong> Permite el uso de discos duros mayores a 2 TB.</li>
+              <li><strong>Interfaz moderna:</strong> Utiliza menús gráficos navegables con mouse y teclado.</li>
+              <li><strong>Mayor velocidad:</strong> Tiempos de arranque mucho más rápidos que el BIOS.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Diferencias con la BIOS:</h4>
+            <ul class="detail-list">
+              <li>UEFI reemplaza la arquitectura rígida del BIOS por una más flexible y modular.</li>
+              <li>Ofrece una interfaz gráfica más intuitiva.</li>
+              <li>Permite actualizaciones de firmware más seguras.</li>
+              <li>Está pensada para sistemas modernos, como Windows 8 o superiores.</li>
+            </ul>
+          </div>
+        </div>
+
+        <p>
+          En conjunto, <strong>UEFI</strong> representa un salto tecnológico que combina rapidez, seguridad y facilidad de uso, 
+          manteniendo la esencia del BIOS pero adaptada a la era moderna.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 🔹 FOOTER -->
+  <footer>
+    <p>© 2025 BIOS y UEFI - Sistemas Operativos</p>
+  </footer>
+</body>
+</html>

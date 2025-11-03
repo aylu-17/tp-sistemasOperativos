@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kernel</title>
+  <link rel="stylesheet" href="./styles/css.css" />
+</head>
+<body>
+  <nav>
+    <h1>Sistemas Operativos</h1>
+    <ul>
+      <li><a href="./index.html">Volver al inicio</a></li>
+    </ul>
+  </nav>
+
+  <section class="content">
+    <h2 class="section-title">El Kernel del Sistema Operativo</h2>
+
+    <div class="card card-large">
+      <h3 class="card-title-large">¿Qué es el Kernel?</h3>
+      <div class="grid grid-2">
+        <div>
+          <p>
+            El <strong>kernel</strong> es el <strong>núcleo</strong> del sistema operativo y el encargado de 
+            <strong>administrar los recursos esenciales</strong> de la computadora.  
+            Se encarga de coordinar la comunicación entre el hardware y el software, 
+            gestionando procesos, memoria, archivos y dispositivos.
+          </p>
+          <p>
+            Actúa como una <strong>capa intermedia</strong> que impide que los programas accedan directamente al hardware, 
+            garantizando la <strong>seguridad, estabilidad y eficiencia</strong> del sistema.
+          </p>
+        </div>
+        <div>
+          <img src="./img/kernel.png" alt="Diagrama del Kernel" class="image-rounded">
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="card-title">Funcionamiento Básico</h3>
+      <div class="grid grid-2">
+        <div>
+          <ol>
+            <li>Un programa solicita recursos (CPU, memoria, disco, etc.).</li>
+            <li>El kernel recibe la solicitud mediante una <strong>llamada al sistema</strong>.</li>
+            <li>Verifica permisos, asigna el recurso y controla su uso.</li>
+            <li>Supervisa que los procesos no interfieran entre sí.</li>
+          </ol>
+        </div>
+        <div>
+          <p>
+            Este proceso ocurre constantemente mientras la computadora está encendida.  
+            Gracias al kernel, múltiples aplicaciones pueden ejecutarse a la vez sin conflictos, 
+            aprovechando de forma <strong>óptima y segura</strong> los recursos del hardware.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card-large">
+      <h3 class="card-title-large">Tipos de Kernel</h3>
+      <p>
+        Existen diferentes tipos de kernel según su estructura interna y la forma en que gestionan los servicios del sistema operativo:
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th>Monolítico</th>
+            <th>Microkernel</th>
+            <th>Híbrido</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Definición</strong></td>
+            <td>Todo el sistema (servicios + gestión de recursos) corre en un único espacio del kernel.</td>
+            <td>Solo el núcleo mínimo (CPU, memoria, comunicación) corre en el kernel; los demás servicios corren en espacio de usuario.</td>
+            <td>Combina ambos modelos, manteniendo un núcleo reducido pero con servicios integrados para mejor rendimiento.</td>
+          </tr>
+          <tr>
+            <td><strong>Rendimiento</strong></td>
+            <td>Muy rápido, con mínima comunicación interna.</td>
+            <td>Más lento, debido a la separación de procesos.</td>
+            <td>Balance entre rendimiento y seguridad.</td>
+          </tr>
+          <tr>
+            <td><strong>Estabilidad</strong></td>
+            <td>Si un módulo falla, puede afectar todo el sistema.</td>
+            <td>Alta estabilidad: los fallos no afectan al núcleo.</td>
+            <td>Más estable que el monolítico, aunque menos que el microkernel.</td>
+          </tr>
+          <tr>
+            <td><strong>Complejidad</strong></td>
+            <td>Fácil de programar pero difícil de mantener.</td>
+            <td>Más complejo pero modular y fácil de depurar.</td>
+            <td>Complejidad intermedia.</td>
+          </tr>
+          <tr>
+            <td><strong>Ejemplos</strong></td>
+            <td>Linux, Unix tradicional</td>
+            <td>Minix, QNX</td>
+            <td>Windows NT/XP/10/11, macOS (XNU)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3 class="card-title">Funciones Principales</h3>
+      <div class="grid grid-2">
+        <div>
+          <ul>
+            <li><strong>Gestión de Procesos:</strong> Controla la creación, ejecución y finalización de procesos.</li>
+            <li><strong>Gestión de Memoria:</strong> Asigna memoria, usa memoria virtual y evita accesos indebidos.</li>
+            <li><strong>Gestión de Dispositivos:</strong> Interactúa con los drivers de hardware.</li>
+          </ul>
+        </div>
+        <div>
+          <ul>
+            <li><strong>Gestión del Sistema de Archivos:</strong> Controla lectura, escritura y permisos.</li>
+            <li><strong>Seguridad:</strong> Supervisa accesos, permisos y aislamiento entre procesos.</li>
+            <li><strong>Comunicación:</strong> Permite que los procesos intercambien información sin interferencias.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card-large">
+      <h3 class="card-title-large">Importancia del Kernel</h3>
+      <p>
+        Sin el kernel, ningún sistema operativo podría funcionar.  
+        Es responsable de mantener el equilibrio entre los programas y los recursos del hardware, 
+        evitando bloqueos y gestionando la carga del sistema.
+      </p>
+      <p>
+        Un kernel eficiente permite que el sistema sea <strong>rápido, estable y seguro</strong>, 
+        siendo el corazón invisible que mantiene a toda la computadora en funcionamiento.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - Sistemas Operativos | Proyecto académico de Aylu</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios del Sistema Operativo</title>
+  <link rel="stylesheet" href="./styles/css.css" />
+</head>
+<body>
+  <!-- 🔹 NAV -->
+  <nav>
+    <h1>Sistemas Operativos</h1>
+    <ul>
+      <li><a href="./index.html">Volver al inicio</a></li>
+    </ul>
+  </nav>
+
+
+
+  <!-- 🔹 CONTENIDO PRINCIPAL -->
+  <main class="main-content container" id="servicios">
+
+    <!-- 🧱 INTRODUCCIÓN -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">💾</div>
+        <h2 class="section-title">Introducción</h2>
+      </div>
+
+      <div class="card card-large">
+        <p>
+          Un <strong>sistema operativo</strong> ofrece una serie de <strong>servicios básicos</strong> que aseguran el correcto funcionamiento de la computadora y la ejecución de los programas.
+          Estos servicios permiten que los recursos del sistema se utilicen de manera eficiente y que los usuarios puedan interactuar con el hardware de forma sencilla y segura.
+        </p>
+        <p>
+          Los principales servicios del sistema operativo incluyen:
+          <strong>gestión de procesos</strong>, <strong>gestión de memoria</strong>, <strong>gestión de archivos</strong>,
+          <strong>gestión de dispositivos</strong> e <strong>interfaz de usuario</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ⚙️ GESTIÓN DE PROCESOS -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">🧠</div>
+        <h2 class="section-title">Gestión de Procesos</h2>
+      </div>
+
+      <div class="card card-large">
+        <p>
+          La <strong>gestión de procesos</strong> se encarga de administrar todos los programas en ejecución dentro del sistema.
+          Un proceso es una instancia de un programa que está siendo ejecutada, y el sistema operativo coordina su inicio, ejecución y finalización.
+        </p>
+
+        <ul>
+          <li><strong>Creación y eliminación:</strong> permite iniciar nuevos procesos (programas) y finalizarlos cuando ya no son necesarios.</li>
+          <li><strong>Control y sincronización:</strong> coordina la ejecución de múltiples procesos para evitar conflictos y optimizar el uso del procesador.</li>
+          <li><strong>Comunicación entre procesos (IPC):</strong> posibilita el intercambio de información entre procesos mediante canales, colas o memoria compartida.</li>
+        </ul>
+
+        <p>
+          En sistemas multitarea, el planificador de procesos (scheduler) decide qué proceso se ejecuta en cada instante, garantizando un reparto justo y eficiente del CPU.
+        </p>
+      </div>
+    </section>
+
+    <!-- 💾 GESTIÓN DE MEMORIA -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">🧮</div>
+        <h2 class="section-title">Gestión de Memoria</h2>
+      </div>
+
+      <div class="card card-large">
+        <p>
+          La <strong>gestión de memoria</strong> controla el uso de la memoria principal (RAM) y la memoria virtual.
+          Permite asignar y liberar espacios de memoria a los procesos según lo necesiten.
+        </p>
+
+        <ul>
+          <li><strong>Asignación y liberación:</strong> el sistema operativo distribuye la memoria a los procesos y la recupera cuando ya no se usa.</li>
+          <li><strong>Memoria virtual:</strong> extiende la memoria física usando el disco duro como apoyo, mediante técnicas como la paginación.</li>
+          <li><strong>Protección de memoria:</strong> evita que un proceso acceda al espacio de otro, garantizando estabilidad y seguridad.</li>
+        </ul>
+
+        <p>
+          Los sistemas modernos usan algoritmos de gestión como <em>First Fit</em>, <em>Best Fit</em> y <em>LRU</em> para optimizar la memoria disponible.
+        </p>
+      </div>
+    </section>
+
+    <!-- 📁 GESTIÓN DE ARCHIVOS -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">📂</div>
+        <h2 class="section-title">Gestión de Archivos</h2>
+      </div>
+
+      <div class="card card-large">
+        <p>
+          La <strong>gestión de archivos</strong> permite organizar, almacenar y recuperar información dentro de un sistema de almacenamiento (como discos o memorias USB).
+        </p>
+
+        <ul>
+          <li><strong>Organización:</strong> el sistema define una estructura jerárquica de directorios y carpetas para mantener los archivos organizados.</li>
+          <li><strong>Acceso:</strong> ofrece operaciones de lectura, escritura y modificación a los programas y usuarios.</li>
+          <li><strong>Seguridad:</strong> establece permisos de acceso para proteger la información de usuarios no autorizados.</li>
+        </ul>
+
+        <p>
+          Además, el sistema de archivos maneja metadatos (como tamaño, propietario, fechas y permisos) y soporta diversos formatos, como <strong>NTFS, FAT32, EXT4</strong> o <strong>APFS</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- 🖥️ GESTIÓN DE DISPOSITIVOS -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">🖥️</div>
+        <h2 class="section-title">Gestión de Dispositivos</h2>
+      </div>
+
+      <div class="card card-large">
+        <p>
+          La <strong>gestión de dispositivos</strong> controla la comunicación entre el sistema operativo y los dispositivos periféricos (teclado, impresora, disco, etc.).
+        </p>
+
+        <ul>
+          <li><strong>Controladores (drivers):</strong> programas especiales que traducen las órdenes del sistema operativo a instrucciones que el hardware entiende.</li>
+          <li><strong>Abstracción de hardware:</strong> los programas no necesitan conocer los detalles técnicos de cada dispositivo para usarlos.</li>
+          <li><strong>Entrada y salida (E/S):</strong> gestiona las operaciones de lectura y escritura hacia los dispositivos de almacenamiento y comunicación.</li>
+        </ul>
+
+        <p>
+          Gracias a esta gestión, los sistemas operativos son capaces de interactuar con una amplia variedad de hardware, manteniendo compatibilidad y estabilidad.
+        </p>
+      </div>
+    </section>
+
+    <!-- 🧭 INTERFAZ DE USUARIO -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">🧭</div>
+        <h2 class="section-title">Interfaz de Usuario</h2>
+      </div>
+
+      <div class="card card-large">
+        <p>
+          La <strong>interfaz de usuario</strong> es el medio mediante el cual el usuario interactúa con el sistema operativo.
+          Puede ser visual o basada en texto, dependiendo del entorno y el tipo de usuario.
+        </p>
+
+        <ul>
+          <li><strong>Interfaz gráfica (GUI):</strong> utiliza elementos visuales como ventanas, menús, íconos y botones. Ejemplos: Windows, macOS, GNOME, KDE.</li>
+          <li><strong>Interfaz de línea de comandos (CLI):</strong> permite interactuar con el sistema escribiendo comandos. Ejemplos: CMD, PowerShell, Bash.</li>
+        </ul>
+
+        <p>
+          La interfaz gráfica es ideal para usuarios comunes, mientras que la línea de comandos ofrece potencia y precisión para tareas técnicas o de administración.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 🔹 FOOTER -->
+  <footer>
+    <p>© 2025 Servicios del Sistema Operativo - Sistemas Operativos</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Partición de Disco</title>
+  <link rel="stylesheet" href="./styles/css.css" />
+</head>
+<body>
+  <!-- 🔹 NAV -->
+  <nav>
+    <h1>Sistemas Operativos</h1>
+    <ul>
+    
+      <li><a href="./index.html">Volver al inicio</a></li>
+    </ul>
+  </nav>
+  <!-- 🔹 CONTENIDO PRINCIPAL -->
+  <main class="main-content container" id="particion">
+
+    <!-- 🧱 SECCIÓN 1: Concepto -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">💡</div>
+        <h2 class="section-title">¿Qué es una Partición de Disco?</h2>
+      </div>
+
+      <div class="card card-large">
+        <h3 class="card-title-large">Definición general</h3>
+        <p>
+          Una <strong>partición</strong> es una división lógica dentro de un disco duro físico.  
+          Cada partición se comporta como un disco independiente, lo que facilita la 
+          organización de datos, la instalación de varios sistemas operativos o la 
+          recuperación en caso de fallos.  
+          Estas divisiones son gestionadas mediante una <strong>tabla de particiones</strong> 
+          que indica dónde empieza y termina cada sección del disco.
+        </p>
+        <p>
+          En la actualidad existen dos sistemas principales de particionado:  
+          <strong>MBR (Master Boot Record)</strong> y <strong>GPT (GUID Partition Table)</strong>, 
+          cada uno con sus propias limitaciones y ventajas.
+        </p>
+      </div>
+    </section>
+
+    <!-- ⚙️ SECCIÓN 2: MBR vs GPT -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon section-icon-accent">⚙️</div>
+        <h2 class="section-title">Comparativa entre MBR y GPT</h2>
+      </div>
+
+      <div class="card card-large">
+        <h3 class="card-title-large">Diferencias principales</h3>
+        <p>
+          La principal diferencia entre <strong>MBR</strong> y <strong>GPT</strong> radica en su capacidad 
+          para manejar el tamaño de los discos y la cantidad de particiones que pueden crearse.  
+          MBR, un formato más antiguo, está limitado a discos de hasta 2 TB y a un máximo de 
+          cuatro particiones primarias.  
+          GPT, por otro lado, admite discos de tamaño prácticamente ilimitado y permite 
+          hasta 128 particiones primarias.
+        </p>
+
+        <!-- Tabla comparativa -->
+        <div class="grid grid-1 table-wrapper">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Característica</th>
+                <th>MBR</th>
+                <th>GPT</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Antigüedad</td>
+                <td>Tecnología más antigua (1983)</td>
+                <td>Más moderna, reemplazo de MBR (estándar UEFI)</td>
+              </tr>
+              <tr>
+                <td>Capacidad máxima</td>
+                <td>Hasta 2 TB</td>
+                <td>Más de 9.4 ZB (zettabytes)</td>
+              </tr>
+              <tr>
+                <td>Cantidad de particiones</td>
+                <td>Hasta 4 particiones primarias</td>
+                <td>Hasta 128 particiones sin necesidad de extender</td>
+              </tr>
+              <tr>
+                <td>Compatibilidad</td>
+                <td>Compatible con BIOS y sistemas antiguos</td>
+                <td>Requiere UEFI; compatible con sistemas actuales</td>
+              </tr>
+              <tr>
+                <td>Seguridad / Respaldo</td>
+                <td>No incluye copia de respaldo de la tabla</td>
+                <td>Tiene copia de seguridad de la tabla en el disco</td>
+              </tr>
+              <tr>
+                <td>Identificación de particiones</td>
+                <td>Usa código de tipo simple</td>
+                <td>Usa identificadores únicos globales (GUID)</td>
+              </tr>
+              <tr>
+                <td>Gestión de errores</td>
+                <td>Limitada, propensa a corrupción</td>
+                <td>Incluye verificación CRC para detectar daños</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          En resumen, <strong>GPT</strong> ofrece mayor seguridad, capacidad y confiabilidad, 
+          mientras que <strong>MBR</strong> sigue siendo útil para sistemas antiguos o entornos 
+          que dependen de compatibilidad con BIOS tradicionales.
+        </p>
+      </div>
+    </section>
+
+    <!-- 🧰 SECCIÓN 3: Programas externos -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">🧰</div>
+        <h2 class="section-title">Programas para crear y gestionar particiones</h2>
+      </div>
+
+      <div class="card card-large">
+        <h3 class="card-title-large">Herramientas externas</h3>
+        <p>
+          Además de las utilidades incluidas en los sistemas operativos (como el 
+          “Administrador de discos” en Windows o el comando <code>fdisk</code> en Linux), 
+          existen herramientas externas que permiten crear, redimensionar o clonar 
+          particiones sin pérdida de datos.  
+          Aquí te presentamos algunas de las más utilizadas:
+        </p>
+
+        <!-- Tabla de programas -->
+        <div class="grid grid-1 table-wrapper">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Programa</th>
+                <th>Sistema compatible</th>
+                <th>Características destacadas</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>GParted</strong></td>
+                <td>Linux (booteable en Windows)</td>
+                <td>Gratuito, completo, ejecutable desde USB</td>
+              </tr>
+              <tr>
+                <td><strong>MiniTool Partition Wizard</strong></td>
+                <td>Windows</td>
+                <td>Interfaz sencilla, redimensiona sin pérdida de datos</td>
+              </tr>
+              <tr>
+                <td><strong>EaseUS Partition Master</strong></td>
+                <td>Windows</td>
+                <td>Soporta MBR/GPT, fusiona y clona particiones</td>
+              </tr>
+              <tr>
+                <td><strong>AOMEI Partition Assistant</strong></td>
+                <td>Windows</td>
+                <td>Convierte entre MBR y GPT, edición avanzada</td>
+              </tr>
+              <tr>
+                <td><strong>Paragon Partition Manager</strong></td>
+                <td>Windows / macOS</td>
+                <td>Potente, orientado a usuarios técnicos</td>
+              </tr>
+              <tr>
+                <td><strong>DiskGenius</strong></td>
+                <td>Windows</td>
+                <td>Incluye recuperación de datos y copias de seguridad</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          Estas herramientas ofrecen opciones avanzadas de gestión de disco y 
+          son ideales para usuarios que buscan controlar de forma precisa la 
+          estructura y rendimiento del almacenamiento en su equipo.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 🔹 FOOTER -->
+  <footer>
+    <p>© 2025 Partición de Disco - Sistemas Operativos</p>
+  </footer>
+</body>
+</html>

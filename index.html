@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistemas Operativos</title>
+  <link rel="stylesheet" href="./styles/css.css" />
+</head>
+<body>
+    <nav>
+    <h1>Sistemas Operativos</h1>
+    <ul>
+        <!-- Solo incluye enlaces a secciones que realmente existan en tu página -->
+        <li><a href="#arquitectura">Introducción</a></li>
+        <li><a href="#componentes">Tipos de SO</a></li>
+        <li><a href="#conceptos">Conceptos</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+    </ul>
+    </nav>
+    <section class="hero">
+        <div class="hero-background"></div>
+            <div class="container">
+                <div class="hero-icons">
+                    <div class="icon-box icon-box-1">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="4 17 10 11 4 5"></polyline>
+                            <line x1="12" y1="19" x2="20" y2="19"></line>
+                        </svg>
+                    </div>
+                    <div class="icon-box icon-box-2">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                            <rect x="9" y="9" width="6" height="6"></rect>
+                            <line x1="9" y1="1" x2="9" y2="4"></line>
+                            <line x1="15" y1="1" x2="15" y2="4"></line>
+                            <line x1="9" y1="20" x2="9" y2="23"></line>
+                            <line x1="15" y1="20" x2="15" y2="23"></line>
+                            <line x1="20" y1="9" x2="23" y2="9"></line>
+                            <line x1="20" y1="14" x2="23" y2="14"></line>
+                            <line x1="1" y1="9" x2="4" y2="9"></line>
+                            <line x1="1" y1="14" x2="4" y2="14"></line>
+                        </svg>
+                    </div>
+                    <div class="icon-box icon-box-3">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="12" x2="2" y2="12"></line>
+                            <path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path>
+                            <line x1="6" y1="16" x2="6.01" y2="16"></line>
+                            <line x1="10" y1="16" x2="10.01" y2="16"></line>
+                        </svg>
+                    </div>
+                </div>
+                <h1 class="hero-title">Sistemas Operativos</h1>
+                <p class="hero-description">Una guía completa sobre todo el software de las computadoras</p>
+                <div class="hero-badges">
+                    <span class="badge badge-primary">Teoría Completa</span>
+                    <span class="badge badge-secondary">Conceptos Clave</span>
+                </div>
+            </div>
+        </section>
+        <main class="main-content">
+            <div class="container">
+                <section id="arquitectura" class="section">
+                    <div class="section-header">
+                        <div class="section-icon section-icon-accent">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                <polyline points="2 17 12 22 22 17"></polyline>
+                                <polyline points="2 12 12 17 22 12"></polyline>
+                            </svg>
+                        </div>
+                        <h2>Introducción</h2>
+                    </div>
+                    <div class="grid grid-2">
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                    <polyline points="2 17 12 22 22 17"></polyline>
+                                    <polyline points="2 12 12 17 22 12"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Qué es un Sistema operativo?</h3>
+                            <p>Un sistema operativo es un conjunto de programas que se encarga de administrar, controlar y coordinar todos los recursos y componentes de una computadora, como la memoria, el procesador, los dispositivos de entrada y salida (teclado, mouse, impresora, etc.), y los programas que el usuario utiliza.</p>
+                            <p>En otras palabras, el sistema operativo actúa como un intermediario entre el usuario y el hardware, ya que el usuario no puede comunicarse directamente con las partes físicas del equipo.</p> 
+                        </div>
+                    
+                        <div class="card">
+                            <h3>Para qué sirve el sistema operativo?</h3>
+                            <p>El sistema operativo tiene varias funciones esenciales:</p>
+                            <ul>
+                                <li><strong>Administrar los recursos del hardware:</strong>
+                                    <p>Controla la CPU, la memoria RAM, los discos duros, impresoras, etc</p>
+                                </li>
+                                <li>
+                                    <strong>Ejecutar programas:</strong>
+                                    <p>Permite abrir y usar aplicaciones (como navegadores, procesadores de texto, juegos, etc).</p>
+                                </li>
+                                <li>
+                                    <strong>Gestionar archivos:</strong>
+                                    <p>Organiza y controla el acceso a los datos almacenados en el disco duro.</p>
+                                </li>
+                                <li>
+                                    <strong>Proveer una interfaz de usuario:</strong>
+                                    <p>Facilita la interacción del usuario con la computadora a través de interfaces gráficas (GUI) o de línea de comandos (CLI).</p>
+                                </li>
+                                <li>
+                                    <strong>Seguridad y protección:</strong>
+                                    <p>Controla el acceso a los recursos del sistema, protegiendo contra accesos no autorizados y gestionando permisos.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="componentes" class="section">
+                    <h2 class="section-title">Tipos de sistemas operativos</h2>                
+                    <div class="grid grid-2">
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="20" x2="16" y2="20"></line>
+                                </svg>
+                            </div>
+                            <h3>Monousuario</h3>
+                            <p>
+                                Permite que solo un usuario utilice el sistema a la vez.  
+                            </p>
+                            <ul class="detail-list">
+                                <li>Admite una sola cuenta o sesión activa.</li>
+                                <li>Recursos no compartidos entre distintos usuarios.</li>
+                                <li>Ejemplo: MS-DOS, versiones básicas de Windows o sistemas embebidos.</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M17 11c1.66 0 3 1.34 3 3v3h-6v-3c0-1.66 1.34-3 3-3z"></path>
+                                    <path d="M3 21v-2a4 4 0 0 1 4-4h2"></path>
+                                </svg>
+                            </div>
+                            <h3>Multiusuario</h3>
+                            <p>Permite que varios usuarios trabajen de forma simultánea.</p>
+                            <ul class="detail-list">
+                                <li>Compartición de recursos</li>
+                                <li>Mayor control de acceso</li>
+                                <li>Ejemplo: Linux, Unix</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                                <line x1="9" y1="9" x2="15" y2="15"></line>
+                            </svg>
+                        </div>
+                            <h3>Monotarea</h3>
+                            <p>Solo ejecuta una tarea o proceso a la vez.</p>
+                            <ul class="detail-list">
+                                <li>Bajo consumo de recursos</li>
+                                <li>Simplicidad de ejecución</li>
+                                <li>Ejemplo: MS-DOS</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="14" rx="2" ry="2"></rect>
+                                    <line x1="8" y1="20" x2="16" y2="20"></line>
+                                </svg>
+                            </div>
+                            <h3>Multitarea</h3>
+                            <p>Permite ejecutar varios programas al mismo tiempo.</p>
+                            <ul class="detail-list">
+                                <li>Mayor eficiencia del sistema</li>
+                                <li>Uso óptimo del procesador</li>
+                                <li>Ejemplo: Windows, macOS</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Tiempo Real</h3>
+                            <p>Responde de forma inmediata a eventos externos.</p>
+                            <ul class="detail-list">
+                                <li>Alta precisión</li>
+                                <li>Uso en sistemas críticos</li>
+                                <li>Ejemplo: QNX, RTLinux</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20"></path>
+                                </svg>
+                            </div>
+                            <h3>Distribuido</h3>
+                            <p>Varios equipos trabajan juntos como un solo sistema.</p>
+                            <ul class="detail-list">
+                                <li>Trabajo en red</li>
+                                <li>Procesamiento compartido</li>
+                                <li>Ejemplo: Plan 9, MOSIX</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="7" y="2" width="10" height="20" rx="2" ry="2"></rect>
+                                    <line x1="12" y1="18" x2="12" y2="18"></line>
+                                </svg>
+                            </div>
+                            <h3>Móvil</h3>
+                            <p>Diseñado especialmente para teléfonos y tablets.</p>
+                            <ul class="detail-list">
+                                <li>Interfaz táctil</li>
+                                <li>Consumo optimizado</li>
+                                <li>Ejemplo: Android, iOS</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+            
+                <section id="conceptos" class="section">
+                    <h2 class="section-title">Conceptos vistos</h2>
+                    <div class="card card-large">
+                        <h3 class="card-title-large">Firmware</h3>
+                        <div class="grid grid-2">
+                            <div>
+                            <p>
+                                El <strong>firmware</strong> es un tipo de software básico grabado en chips dentro de los
+                                dispositivos electrónicos. Su función es controlar directamente el hardware
+                                y permitir que el sistema operativo se comunique con los componentes físicos.
+                            </p>
+                            <ul class="concept-list">
+                                <li>Está almacenado en memoria ROM, EEPROM o Flash.</li>
+                                <li>Permite que el hardware arranque y funcione correctamente.</li>
+                                <li>Actúa como intermediario entre el hardware y el sistema operativo.</li>
+                            </ul>
+                            </div>
+                            <a href="./firmware.html" class="ver-mas">Ver más →</a>
+                        </div>
+                    </div>
+                    <div class="card card-large">
+
+                            <h3 class="card-title-large">BIOS y UEFI</h3>
+                            <div class="grid grid-2">
+                                <!-- Columna BIOS -->
+                                <div>
+                                    <p><strong>BIOS (Basic Input/Output System)</strong> es el software que se ejecuta al encender la computadora. 
+                                    Inicializa y prueba los componentes de hardware antes de cargar el sistema operativo.</p>
+                                    <ul class="concept-list">
+                                        <li><strong>Función:</strong> Se ejecuta antes del sistema operativo para preparar el hardware.</li>
+                                        <li><strong>Proceso de inicio:</strong> Realiza el POST (Power-On Self Test) para verificar el hardware.</li>
+                                        <li><strong>Limitaciones:</strong> Soporta discos de hasta 2.2 TB y utiliza el esquema MBR.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- Columna UEFI -->
+                                <div>
+                                    <p><strong>UEFI (Unified Extensible Firmware Interface)</strong> es la evolución moderna de la BIOS. 
+                                    Mejora la interacción entre el firmware y el sistema operativo con una interfaz más avanzada y segura.</p>
+                                    <ul class="concept-list">
+                                        <li><strong>Sustituto de la BIOS:</strong> Reemplaza a la BIOS tradicional con mayor flexibilidad.</li>
+                                        <li><strong>Interfaz gráfica:</strong> Permite navegar con ratón y teclado.</li>
+                                        <li><strong>Soporte para grandes discos:</strong> Usa el esquema GPT, superando los límites del MBR.</li>
+                                    </ul>
+                                </div>
+                                <a href="./biosyuefi.html" class="ver-mas">Ver más →</a>
+                            </div>
+                    </div>
+                    <div class="card card-large">
+                        <h3 class="card-title-large">Partición de Disco</h3>
+                        <p>Una <strong>partición de disco</strong> divide un disco físico en partes lógicas para organizar y gestionar los datos. 
+                        Cada partición puede tener su propio sistema de archivos o sistema operativo.</p>
+
+                        <div class="grid grid-2">
+                            <div>
+                            <h4>MBR (Master Boot Record)</h4>
+                            <p>Formato antiguo (1983) con soporte limitado.</p>
+                            <ul class="concept-list">
+                                <li>Hasta 2 TB por disco.</li>
+                                <li>Máx. 4 particiones primarias.</li>
+                                <li>Compatible con BIOS.</li>
+                            </ul>
+                            </div>
+
+                            <div>
+                            <h4>GPT (GUID Partition Table)</h4>
+                            <p>Formato moderno usado con UEFI.</p>
+                            <ul class="concept-list">
+                                <li>Soporta discos mayores a 9.4 ZB.</li>
+                                <li>Hasta 128 particiones.</li>
+                                <li>Mayor seguridad y respaldo.</li>
+                            </ul>
+                            </div>
+                            <a href="./particiondedisco.html" class="ver-mas">Ver más →</a>
+                        </div>
+                    </div>
+                    <div class="card card-large">
+                        <h3 class="card-title-large">Servicios del sistema operativo</h3>
+                        <div class="grid grid-2">
+                        <!-- Gestión de Procesos -->
+                        <div class="card">
+                        <div class="card-icon card-icon-primary">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 12h6M9 6h6M9 18h6"></path>
+                            </svg>
+                        </div>
+                        <h3>Gestión de Procesos</h3>
+                        <p>Administra la creación, ejecución y comunicación entre procesos.</p>
+                        <ul class="detail-list">
+                            <li>Creación y eliminación de procesos</li>
+                            <li>Sincronización y control</li>
+                            <li>Comunicación entre procesos</li>
+                        </ul>
+                        </div>
+
+                        <!-- Gestión de Memoria -->
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                                <path d="M4 9h16M9 4v16"></path>
+                                </svg>
+                            </div>
+                            <h3>Gestión de Memoria</h3>
+                            <p>Controla la asignación, uso y protección de la memoria del sistema.</p>
+                            <ul class="detail-list">
+                                <li>Asignación y liberación de RAM</li>
+                                <li>Memoria virtual</li>
+                                <li>Protección de memoria</li>
+                            </ul>
+                        </div>
+
+                        <!-- Gestión de Archivos -->
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Gestión de Archivos</h3>
+                            <p>Organiza y controla el acceso a los archivos del sistema.</p>
+                            <ul class="detail-list">
+                                <li>Organización y almacenamiento</li>
+                                <li>Acceso y permisos</li>
+                                <li>Seguridad de archivos</li>
+                            </ul>
+                        </div>
+
+                        <!-- Gestión de Dispositivos -->
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="7" width="20" height="10" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>
+                            </div>
+                            <h3>Gestión de Dispositivos</h3>
+                            <p>Administra la comunicación entre el sistema y los periféricos.</p>
+                            <ul class="detail-list">
+                                <li>Control de dispositivos</li>
+                                <li>Abstracción de hardware</li>
+                                <li>Entrada y salida (E/S)</li>
+                            </ul>
+                        </div>
+
+                        <!-- Interfaz de Usuario -->
+                        <div class="card">
+                            <div class="card-icon card-icon-primary">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="20" x2="16" y2="20"></line>
+                                </svg>
+                            </div>
+                            <h3>Interfaz de Usuario</h3>
+                            <p>Permite al usuario interactuar con el sistema y sus programas.</p>
+                            <ul class="detail-list">
+                                <li>Interfaz gráfica (GUI)</li>
+                                <li>Línea de comandos (CLI)</li>
+                                <li>Gestión de ventanas</li>
+                            </ul>
+                        </div>
+                        <a href="./servicios.html" class="ver-mas">Ver más →</a>
+                    </div>
+                    </div>
+                    <div class="card card-large">
+                        <h3 class="card-title-large">Kernel</h3>
+                        <p>
+                            El <strong>kernel</strong> es el núcleo del sistema operativo. Se encarga de la comunicación entre el 
+                            <strong>hardware</strong> y el <strong>software</strong>, administrando los recursos del sistema como 
+                            memoria, procesos, dispositivos de entrada/salida y archivos.  
+                            Funciona como una <em>“capa intermedia”</em>: los programas no acceden directamente al hardware, 
+                            sino a través del kernel.
+                        </p>
+
+                        <h4>Funcionamiento básico:</h4>
+                        <ol class="concept-list">
+                            <li>Un programa solicita usar memoria, CPU o un dispositivo mediante una llamada al sistema.</li>
+                            <li>El kernel recibe la petición.</li>
+                            <li>El kernel gestiona el recurso, controlando permisos y evitando conflictos.</li>
+                        </ol>
+                        <a href="./kernel.html" class="ver-mas">Ver más →</a>
+                    </div>
+                    <div class="card card-large">
+                        <h3 class="card-title-large">Gestión del Sistema Operativo</h3>
+                        <p>
+                            El sistema operativo se encarga de la <strong>gestión y control de los recursos</strong> del computador, 
+                            asegurando que el hardware y el software trabajen de manera coordinada.  
+                            Sus principales áreas de gestión permiten mantener el rendimiento, la seguridad y la estabilidad del sistema.
+                        </p>
+
+                        <div class="grid grid-2">
+                            <div class="card">
+                                <h4>Gestión de Procesos</h4>
+                                <p>Administra la creación, ejecución y finalización de los programas en ejecución.</p>
+                                <ul class="concept-list">
+                                    <li>Planificación de procesos.</li>
+                                    <li>Sincronización y comunicación.</li>
+                                    <li>Control de estados y prioridad.</li>
+                                </ul>
+                            </div>
+                            <div class="card">
+                                <h4>Gestión de Memoria</h4>
+                                <p>Controla la asignación, uso y liberación de la memoria principal del sistema.</p>
+                                <ul class="concept-list">
+                                    <li>Asignación de RAM a procesos.</li>
+                                    <li>Memoria virtual y segmentación.</li>
+                                    <li>Protección contra accesos indebidos.</li>
+                                </ul>
+                            </div>
+
+                            <div class="card">
+                                <h4>Gestión de Dispositivos de Entrada/Salida</h4>
+                                <p>Administra la comunicación entre el sistema y los periféricos.</p>
+                                <ul class="concept-list">
+                                    <li>Controladores y drivers.</li>
+                                    <li>Colas de E/S.</li>
+                                    <li>Interrupciones y buffers.</li>
+                                </ul>
+                            </div>
+
+                            <div class="card">
+                                <h4>Gestión de Archivos</h4>
+                                <p>Organiza, almacena y controla el acceso a los archivos en el sistema.</p>
+                                <ul class="concept-list">
+                                    <li>Creación, lectura y escritura.</li>
+                                    <li>Permisos y seguridad.</li>
+                                    <li>Sistemas de archivos.</li>
+                                </ul>
+                            </div>
+
+                            <div class="card">
+                                <h4>Seguridad y Protección</h4>
+                                <p>Garantiza que los recursos sean usados de forma segura y autorizada.</p>
+                                <ul class="concept-list">
+                                    <li>Control de accesos y usuarios.</li>
+                                    <li>Autenticación y cifrado.</li>
+                                    <li>Protección contra fallos y malware.</li>
+                                </ul>
+                            </div>
+
+                            <div class="card">
+                                <h4>Gestión de Comunicaciones</h4>
+                                <p>Facilita la transferencia de información entre procesos o sistemas en red.</p>
+                                <ul class="concept-list">
+                                    <li>Protocolos de comunicación.</li>
+                                    <li>Intercambio de mensajes.</li>
+                                    <li>Soporte a redes locales y distribuidas.</li>
+                                </ul>
+                            </div>
+
+                            <div class="card">
+                                <h4>Gestión de Recursos e Interfaz con el Usuario</h4>
+                                <p>Coordina el uso eficiente del hardware y proporciona medios para interactuar con el sistema.</p>
+                                <ul class="concept-list">
+                                    <li>Distribución equilibrada de CPU, memoria y dispositivos.</li>
+                                    <li>Interfaces gráficas (GUI) y de línea de comandos (CLI).</li>
+                                    <li>Experiencia de usuario fluida y accesible.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+                <section class="section" id="quiz">
+                    <h3>Quiz: ¿Cuánto Sabés de Sistemas Operativos?</h3>
+
+                    <div class="quiz" id="quizContainer">
+                        <p id="pregunta"></p>
+                        <div id="opciones"></div>
+                        <button class="btn" id="siguiente" onclick="siguientePregunta()" disabled>Siguiente</button>
+                        <p id="resultado"></p>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <footer>
+            <p>Proyecto educativo sobre Sistemas Operativos © 2025</p>
+        </footer>
+    </body>
+    <script src="./script/script.js"></script>
+</html>
